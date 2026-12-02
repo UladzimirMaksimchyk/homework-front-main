@@ -2,15 +2,16 @@
 type ButtonType={
     title: string
     onClick?: () => void
+    onKeyDown?: () => void
 }
 
-export const Button1 = ({title,onClick}:ButtonType) => {
+export const Button1 = ({title,onClick,onKeyDown}:ButtonType) => {
 
     const onClickHandler=()=>{
         return {onClick}
     }
 
     return (
-        <button onClick={onClickHandler}> {title}</button>
+        <button onClick={onClickHandler} onKeyDown={onKeyDown}> {title}</button>
     );
 };
