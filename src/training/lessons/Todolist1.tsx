@@ -1,6 +1,8 @@
 import {FilterValue, Task} from "./App1";
 import {Button1} from "./Button1";
 import {ChangeEvent, useState} from "react";
+import "../../App.css";
+
 
 type TodolistType = {
     title: string
@@ -9,11 +11,19 @@ type TodolistType = {
     deleteTask: (Id: string) => void
     changeFilter: (filter: FilterValue) => void
     createTasks: (title: string) => void
-    changeTaskStatus: (taskid:string,isDone:boolean) => void
+    changeTaskStatus: (taskid: string, isDone: boolean) => void
 }
 
 
-export const Todolist1 = ({title, tasks, date, deleteTask, changeFilter, createTasks,changeTaskStatus}: TodolistType) => {
+export const Todolist1 = ({
+                              title,
+                              tasks,
+                              date,
+                              deleteTask,
+                              changeFilter,
+                              createTasks,
+                              changeTaskStatus
+                          }: TodolistType) => {
 
     const [taskTitle, setTaskTitle] = useState("")
 
@@ -23,20 +33,20 @@ export const Todolist1 = ({title, tasks, date, deleteTask, changeFilter, createT
     }
 
 
-
-
     return (
         <div>
             <div>
                 <h3>{title}</h3>
                 <div>
-                    <input value={taskTitle}
-                           onChange={(e) => setTaskTitle(e.currentTarget.value)}
-                           onKeyDown={e => {
-                               if (e.key === "Enter") {
-                                   createTaskHandler()
-                               }
-                           }}
+                    <input className="error"
+                        value={taskTitle}
+                        onChange={(e) => setTaskTitle(e.currentTarget.value)}
+                        onKeyDown={e => {
+                            if (e.key === "Enter") {
+                                createTaskHandler()
+                            }
+                        }}
+
                     />
                     <Button1 title={"+"} onClick={
                                              createTaskHandler
@@ -51,7 +61,7 @@ export const Todolist1 = ({title, tasks, date, deleteTask, changeFilter, createT
 
                         const changeTaskStatusHandler = (e: ChangeEvent<HTMLInputElement>) => {
                             const newStatusValue = e.currentTarget.checked
-                            changeTaskStatus(t.id,newStatusValue)
+                            changeTaskStatus(t.id, newStatusValue)
                         }
 
                         return (
