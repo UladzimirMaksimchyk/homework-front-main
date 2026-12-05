@@ -12,6 +12,7 @@ type TodolistType = {
     changeFilter: (filter: FilterValue) => void
     createTasks: (title: string) => void
     changeTaskStatus: (taskid: string, isDone: boolean) => void
+    onDeleteTl: () => void
 }
 
 
@@ -22,7 +23,8 @@ export const Todolist1 = ({
                               deleteTask,
                               changeFilter,
                               createTasks,
-                              changeTaskStatus
+                              changeTaskStatus,
+                              onDeleteTl,
                           }: TodolistType) => {
 
     const [taskTitle, setTaskTitle] = useState("")
@@ -39,13 +41,13 @@ export const Todolist1 = ({
                 <h3>{title}</h3>
                 <div>
                     <input className="error"
-                        value={taskTitle}
-                        onChange={(e) => setTaskTitle(e.currentTarget.value)}
-                        onKeyDown={e => {
-                            if (e.key === "Enter") {
-                                createTaskHandler()
-                            }
-                        }}
+                           value={taskTitle}
+                           onChange={(e) => setTaskTitle(e.currentTarget.value)}
+                           onKeyDown={e => {
+                               if (e.key === "Enter") {
+                                   createTaskHandler()
+                               }
+                           }}
 
                     />
                     <Button1 title={"+"} onClick={
@@ -80,7 +82,7 @@ export const Todolist1 = ({
                     <Button1 title={"Completed"} onClick={() => changeFilter("completed")}/>
                 </div>
             </div>
-            <Button1 title={"Delete All"}/>
+            <Button1 title={"Delete All"} onClick={onDeleteTl}/>
             <div>{date}</div>
 
         </div>
