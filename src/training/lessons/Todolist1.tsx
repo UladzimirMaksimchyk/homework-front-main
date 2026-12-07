@@ -29,6 +29,8 @@ export const Todolist1 = ({
 
     const [taskTitle, setTaskTitle] = useState("")
 
+    const[error, setError] = useState<string | null>(null)
+
     const createTaskHandler = () => {
         createTasks(taskTitle)
         setTaskTitle("")
