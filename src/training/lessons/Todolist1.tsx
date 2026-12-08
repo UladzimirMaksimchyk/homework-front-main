@@ -32,8 +32,13 @@ export const Todolist1 = ({
     const[error, setError] = useState<string | null>(null)
 
     const createTaskHandler = () => {
-        createTasks(taskTitle)
-        setTaskTitle("")
+        // 2. Проверяем, не пустая ли строка (trim убирает пробелы по краям)
+        if (taskTitle.trim() !== "") {
+            createTasks(taskTitle.trim())
+            setTaskTitle("")
+        } else {
+            setError("Title is required!")
+        }
     }
 
 
@@ -42,14 +47,14 @@ export const Todolist1 = ({
             <div>
                 <h3>{title}</h3>
                 <div>
-                    <input className="error"
-                           value={taskTitle}
-                           onChange={(e) => setTaskTitle(e.currentTarget.value)}
-                           onKeyDown={e => {
-                               if (e.key === "Enter") {
-                                   createTaskHandler()
-                               }
-                           }}
+                    <input className={error?"error":""}
+                        value={taskTitle}
+                        onChange={(e) => setTaskTitle(e.currentTarget.value)}
+                        onKeyDown={e => {
+                            if (e.key === "Enter") {
+                                createTaskHandler()
+                            }
+                        }}
 
                     />
                     <Button1 title={"+"} onClick={
