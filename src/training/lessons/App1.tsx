@@ -11,6 +11,9 @@ export type Task = {
 }
 
 export const App1 = () => {
+
+    // let[todolists, setTodolists] = useState("");
+
     const [tasks, setTasks] = useState<Task[]>([
         {id:v1(), title: 'HTML&CSS', isDone: true},
         {id:v1(), title: 'JS', isDone: true},
