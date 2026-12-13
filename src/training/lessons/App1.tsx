@@ -14,6 +14,9 @@ export const App1 = () => {
 
     // let[todolists, setTodolists] = useState("");
 
+    // const todolistId1=v1();
+    // const todolistId2=v1();
+
     const [tasks, setTasks] = useState<Task[]>([
         {id:v1(), title: 'HTML&CSS', isDone: true},
         {id:v1(), title: 'JS', isDone: true},
