@@ -12,10 +12,15 @@ export type Task = {
 
 export const App1 = () => {
 
-    // let[todolists, setTodolists] = useState("");
+
 
     // const todolistId1=v1();
     // const todolistId2=v1();
+
+    // let[todolists, setTodolists] = useState([
+    // {id:todolistId1,title:"What to learn",filter:"all"}
+    // {id:todolistId2,title:"What to buy",filter:"active"}
+    // ]);
 
     const [tasks, setTasks] = useState<Task[]>([
         {id:v1(), title: 'HTML&CSS', isDone: true},
