@@ -13,7 +13,6 @@ export type Task = {
 export const App1 = () => {
 
 
-
     // const todolistId1=v1();
     // const todolistId2=v1();
 
@@ -21,6 +20,15 @@ export const App1 = () => {
     // {id:todolistId1,title:"What to learn",filter:"all"}
     // {id:todolistId2,title:"What to buy",filter:"active"}
     // ]);
+    // const [tasks, setTasks] = useState({
+    //     [todolistId1]: [{id: v1(), title: 'HTML&CSS', isDone: true},
+    //         {id: v1(), title: 'JS', isDone: true},
+    //         {id: v1(), title: 'ReactJS', isDone: false},
+    //         {id: v1(), title: 'Redux', isDone: false}],
+    //     [todolistId2]: [{id: v1(), title: 'ReactJS', isDone: false},
+    //         {id: v1(), title: 'Redux', isDone: false}]
+    // })
+
 
     const [tasks, setTasks] = useState<Task[]>([
         {id:v1(), title: 'HTML&CSS', isDone: true},
@@ -35,7 +43,7 @@ export const App1 = () => {
         })
         setTasks(filteredTasks);
     }
-    const changeFilter = (filter:FilterValue) => {
+    const changeFilter = (filter: FilterValue) => {
         setFilter(filter)
 
     }
@@ -48,14 +56,14 @@ export const App1 = () => {
         filteredTasks = tasks.filter(t => t.isDone)
     }
 
-    const createTasks=(title:string)=>{
-        const newTask= {id:v1(), title, isDone: false}
-        const newTasks=[newTask,...tasks]
+    const createTasks = (title: string) => {
+        const newTask = {id: v1(), title, isDone: false}
+        const newTasks = [newTask, ...tasks]
         setTasks(newTasks)
     }
 
-    const changeTaskStatus=(taskid:string,isDone:boolean)=>{
-        setTasks(tasks.map(t=>t.id==taskid?{...t,isDone:isDone}:t))
+    const changeTaskStatus = (taskid: string, isDone: boolean) => {
+        setTasks(tasks.map(t => t.id == taskid ? {...t, isDone: isDone} : t))
 // const task=tasks.find(t=>t.id===taskid)
 //         if(task){
 //             task.isDone=isDone
@@ -63,9 +71,9 @@ export const App1 = () => {
 //         }
     }
 
-const onDeleteTl=()=>{
+    const onDeleteTl = () => {
         setTasks([])
-}
+    }
 
     return (
         <div className="app">
