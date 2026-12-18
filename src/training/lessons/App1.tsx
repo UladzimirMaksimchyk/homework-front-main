@@ -76,6 +76,20 @@ export const App1 = () => {
     }
 
     return (
+        // <div >
+        //     {todolists.map(t=>{
+        //         return(
+        //             <Todolist1 title={"Tasks"}
+        //                        tasks={filteredTasks}
+        //                        deleteTask={deleteTask}
+        //                        changeFilter={changeFilter}
+        //                        createTasks={createTasks}
+        //                        changeTaskStatus={changeTaskStatus}
+        //                        onDeleteTl={onDeleteTl}
+        //             />
+        //         )
+        //     })}
+        // </div>
         <div className="app">
             <Todolist1 title={"Tasks"}
                        tasks={filteredTasks}
