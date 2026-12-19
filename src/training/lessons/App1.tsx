@@ -79,7 +79,7 @@ export const App1 = () => {
         // <div >
         //     {todolists.map(t=>{
         //         return(
-        //             <Todolist1 title={"Tasks"}
+        //             <Todolist1 title={t.title}
         //                        tasks={filteredTasks}
         //                        deleteTask={deleteTask}
         //                        changeFilter={changeFilter}
