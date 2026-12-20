@@ -20,6 +20,7 @@ export const App1 = () => {
     // {id:todolistId1,title:"What to learn",filter:"all"}
     // {id:todolistId2,title:"What to buy",filter:"active"}
     // ]);
+
     // const [tasks, setTasks] = useState({
     //     [todolistId1]: [{id: v1(), title: 'HTML&CSS', isDone: true},
     //         {id: v1(), title: 'JS', isDone: true},
@@ -80,7 +81,7 @@ export const App1 = () => {
         //     {todolists.map(t=>{
         //         return(
         //             <Todolist1 title={t.title}
-        //                        tasks={filteredTasks}
+        //                        tasks={t.id}
         //                        deleteTask={deleteTask}
         //                        changeFilter={changeFilter}
         //                        createTasks={createTasks}
