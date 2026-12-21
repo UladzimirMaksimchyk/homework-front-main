@@ -32,10 +32,10 @@ export const App1 = () => {
 
 
     const [tasks, setTasks] = useState<Task[]>([
-        {id:v1(), title: 'HTML&CSS', isDone: true},
-        {id:v1(), title: 'JS', isDone: true},
-        {id:v1(), title: 'ReactJS', isDone: false},
-        {id:v1(), title: 'Redux', isDone: false},
+        {id: v1(), title: 'HTML&CSS', isDone: true},
+        {id: v1(), title: 'JS', isDone: true},
+        {id: v1(), title: 'ReactJS', isDone: false},
+        {id: v1(), title: 'Redux', isDone: false},
     ])
 
     const deleteTask = (Id: string) => {
@@ -79,28 +79,37 @@ export const App1 = () => {
     return (
         // <div >
         //     {todolists.map(t=>{
-        //         return(
-        //             <Todolist1 title={t.title}
-        //                        tasks={t.id}
-        //                        deleteTask={deleteTask}
-        //                        changeFilter={changeFilter}
-        //                        createTasks={createTasks}
-        //                        changeTaskStatus={changeTaskStatus}
-        //                        onDeleteTl={onDeleteTl}
-        //             />
-        //         )
-        //     })}
-        // </div>
-        <div className="app">
-            <Todolist1 title={"Tasks"}
-                       tasks={filteredTasks}
-                       deleteTask={deleteTask}
-                       changeFilter={changeFilter}
-                       createTasks={createTasks}
-                       changeTaskStatus={changeTaskStatus}
-                       onDeleteTl={onDeleteTl}
-            />
-        </div>
-    )
+
+    //
+        //  let filteredTasks = tasks[t.id]
+        // if (filter === "active") {
+        //     filteredTasks = tasks.filter(t => !t.isDone)
+        // }
+        // if (filter === "completed") {
+        //     filteredTasks = tasks.filter(t => t.isDone)
+        // }
+    //         return(
+    //             <Todolist1 title={t.title}
+    //                        tasks={t.id}
+    //                        deleteTask={deleteTask}
+    //                        changeFilter={changeFilter}
+    //                        createTasks={createTasks}
+    //                        changeTaskStatus={changeTaskStatus}
+    //                        onDeleteTl={onDeleteTl}
+    //             />
+    //         )
+    //     })}
+    // </div>
+    <div className="app">
+        <Todolist1 title={"Tasks"}
+                   tasks={filteredTasks}
+                   deleteTask={deleteTask}
+                   changeFilter={changeFilter}
+                   createTasks={createTasks}
+                   changeTaskStatus={changeTaskStatus}
+                   onDeleteTl={onDeleteTl}
+        />
+    </div>
+)
 }
 
