@@ -90,7 +90,7 @@ export const App1 = () => {
         // }
     //         return(
     //             <Todolist1 title={t.title}
-    //                        tasks={t.id}
+    //                        tasks={filteredTasks}
     //                        deleteTask={deleteTask}
     //                        changeFilter={changeFilter}
     //                        createTasks={createTasks}
