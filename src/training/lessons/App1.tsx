@@ -71,7 +71,11 @@ export const App1 = () => {
 //             setTasks([...tasks])
 //         }
     }
-
+    // const onDeleteTl = (todolistId: string) => {
+    //     setTodolists(todolists.filter(todolist => todolist.id !== todolistId))
+    //     delete tasks[todolistId]
+    //     setTasks({ ...tasks })
+    // }
     const onDeleteTl = () => {
         setTasks([])
     }
