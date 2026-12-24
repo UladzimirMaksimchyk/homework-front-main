@@ -44,6 +44,10 @@ export const App1 = () => {
         })
         setTasks(filteredTasks);
     }
+    // const deleteTask = (todolistId: string, taskId: string) => {
+    //     setTasks({ ...tasks, [todolistId]: tasks[todolistId].filter(task => task.id !== taskId) })
+    // }
+
     const changeFilter = (filter: FilterValue) => {
         setFilter(filter)
 
