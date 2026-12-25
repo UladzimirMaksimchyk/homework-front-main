@@ -52,6 +52,11 @@ export const App1 = () => {
         setFilter(filter)
 
     }
+    // const changeFilter = (todolistId: string, filter: FilterValues) => {
+    //     setTodolists(todolists.map(todolist => todolist.id === todolistId ? { ...todolist, filter } : todolist))
+    // }
+
+
     const [filter, setFilter] = useState<FilterValue>("all");
     let filteredTasks = tasks
     if (filter === "active") {
