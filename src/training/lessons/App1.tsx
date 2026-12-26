@@ -71,6 +71,10 @@ export const App1 = () => {
         const newTasks = [newTask, ...tasks]
         setTasks(newTasks)
     }
+    // const createTask = (todolistId: string, title: string) => {
+    //     const newTask = {id: v1(), title, isDone: false}
+    //     setTasks({ ...tasks, [todolistId]: [newTask, ...tasks[todolistId]] })
+    // }
 
     const changeTaskStatus = (taskid: string, isDone: boolean) => {
         setTasks(tasks.map(t => t.id == taskid ? {...t, isDone: isDone} : t))
@@ -94,6 +98,7 @@ export const App1 = () => {
         //     {todolists.map(t=>{
 
     //
+
         //  let filteredTasks = tasks[t.id]
         // if (filter === "active") {
         //     filteredTasks = tasks.filter(t => !t.isDone)
